@@ -6,6 +6,12 @@ Official binary distribution of **`initializ`** — the Initializ AI Platform CL
 
 ## Install
 
+### Homebrew (macOS / Linux)
+
+```sh
+brew install initializ/tap/initializ
+```
+
 ### Script (Linux / macOS)
 
 ```sh
@@ -16,13 +22,17 @@ Installs the latest release to `/usr/local/bin` (override with `INSTALL_DIR=...`
 
 ### Manual download
 
-Grab the archive for your platform from the [releases page](https://github.com/initializ/cli/releases), verify it against `checksums.txt`, and put the `initializ` binary on your `PATH`:
+Download the [latest release](https://github.com/initializ/cli/releases/latest) for your platform, verify it against `checksums.txt`, and put the `initializ` binary on your `PATH`:
 
-| Platform | Archive |
+| Platform | Latest download |
 | --- | --- |
-| Linux (amd64 / arm64) | `initializ_linux_<arch>.tar.gz` |
-| macOS (amd64 / arm64) | `initializ_darwin_<arch>.tar.gz` |
-| Windows (amd64) | `initializ_windows_amd64.zip` |
+| Linux amd64 | [initializ_linux_amd64.tar.gz](https://github.com/initializ/cli/releases/latest/download/initializ_linux_amd64.tar.gz) |
+| Linux arm64 | [initializ_linux_arm64.tar.gz](https://github.com/initializ/cli/releases/latest/download/initializ_linux_arm64.tar.gz) |
+| macOS Apple Silicon | [initializ_darwin_arm64.tar.gz](https://github.com/initializ/cli/releases/latest/download/initializ_darwin_arm64.tar.gz) |
+| macOS Intel | [initializ_darwin_amd64.tar.gz](https://github.com/initializ/cli/releases/latest/download/initializ_darwin_amd64.tar.gz) |
+| Windows amd64 | [initializ_windows_amd64.zip](https://github.com/initializ/cli/releases/latest/download/initializ_windows_amd64.zip) |
+
+> macOS note: binaries are not yet notarized. Browser-downloaded archives are quarantined by macOS and Gatekeeper will show "Apple could not verify…" — prefer Homebrew or the install script (neither quarantines), or clear the flag with `xattr -d com.apple.quarantine ./initializ`.
 
 ### Container image (container-native CI)
 
